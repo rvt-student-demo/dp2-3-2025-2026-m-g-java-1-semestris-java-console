@@ -18,6 +18,7 @@ class Student {
         this.age = age;
         this.isGraduated = isGraduated;
         this.isExamsWritten = isExamsWritten;
+        
     }
 
     void showInfo(){
